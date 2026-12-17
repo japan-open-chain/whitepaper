@@ -1,0 +1,99 @@
+---
+title: Japan Open Chain ブランドガイドライン
+navigation:
+  order: 100
+---
+
+# Japan Open Chain ブランドガイドライン
+
+Japan Open Chain（JOC）のロゴとシンボルの素材、および使用上のルールをまとめています。ウェブサイト、記事、資料、ウォレットやアプリなどで JOC を紹介するときにご利用ください。
+
+## 一括ダウンロード
+
+すべてのロゴとシンボル（SVG・PNG）を 1 つにまとめた ZIP ファイルです。
+
+**[japan-open-chain-brand-assets.zip をダウンロード](japan-open-chain-brand-assets.zip)**
+
+個別のファイルは、以下の各項目からダウンロードできます。印刷物や大きく表示する場合は、拡大しても劣化しない SVG をお使いください。
+
+## 素材一覧
+
+| 名前 | 種別 | 主な用途 | ファイル形式 |
+| --- | --- | --- | --- |
+| [Text Logo](#text-logo) | ロゴ | ウェブサイト、メール、文書 | SVG、PNG |
+| [Square Logo](#square-logo) | ロゴ | ウェブサイト、メール、文書 | SVG、PNG |
+| [Token Symbol](#token-symbol) | トークンシンボル | 暗号資産 JOC の表示 | SVG、PNG |
+| [JOC Mainnet Symbol](#joc-mainnet-symbol) | ネットワークシンボル | JOC メインネットの表示 | SVG、PNG |
+| [JOC Testnet Symbol](#joc-testnet-symbol) | ネットワークシンボル | JOC テストネットの表示 | SVG、PNG |
+
+## Text Logo
+
+横長のロゴです。ウェブサイト、メール、文書に使います。
+
+<img src="assets/text-logo/joc-text-logo-color.svg" alt="Text Logo（Color）：白地に黒の文字で JAPAN OPEN CHAIN と横一列に書かれ、OPEN の O だけが赤い" width="480" />
+
+| バリエーション | SVG | PNG（2000 × 388 px） |
+| --- | --- | --- |
+| Color（明るい背景用） | [joc-text-logo-color.svg](assets/text-logo/joc-text-logo-color.svg) | [joc-text-logo-color.png](assets/text-logo/joc-text-logo-color.png) |
+| White（暗い背景用） | [joc-text-logo-white.svg](assets/text-logo/joc-text-logo-white.svg) | [joc-text-logo-white.png](assets/text-logo/joc-text-logo-white.png) |
+
+> **ご注意**
+>
+> White の SVG は黒い背景を含みます。PNG は背景が透明で、白い文字だけです。暗い背景の上に重ねるときは PNG をお使いください。
+
+## Square Logo
+
+正方形のロゴです。ウェブサイト、メール、文書のほか、アイコンとしても使えます。
+
+<img src="assets/square-logo/joc-square-logo-color.svg" alt="Square Logo（Color）：白い正方形の中に JAPAN、OPEN、CHAIN が 3 行で書かれ、OPEN の O だけが赤い" width="200" />
+
+| バリエーション | SVG | PNG（2000 × 2000 px） |
+| --- | --- | --- |
+| Color（明るい背景用） | [joc-square-logo-color.svg](assets/square-logo/joc-square-logo-color.svg) | [joc-square-logo-color.png](assets/square-logo/joc-square-logo-color.png) |
+| Border（黒い枠付き） | [joc-square-logo-border.svg](assets/square-logo/joc-square-logo-border.svg) | [joc-square-logo-border.png](assets/square-logo/joc-square-logo-border.png) |
+| White（暗い背景用） | [joc-square-logo-white.svg](assets/square-logo/joc-square-logo-white.svg) | [joc-square-logo-white.png](assets/square-logo/joc-square-logo-white.png) |
+
+> **ご注意**
+>
+> White の SVG は黒い背景を含みます。PNG は背景が透明で、白い文字だけです。暗い背景の上に重ねるときは PNG をお使いください。
+
+## Token Symbol
+
+暗号資産 JOC を表すシンボルです。取引所、ウォレット、価格情報サイトなどで JOC を表示するときに使います。デザインは [JOC Mainnet Symbol](#joc-mainnet-symbol) と同じで、同じファイルを使います。
+
+<img src="assets/network-symbol/joc-mainnet-symbol.svg" alt="Token Symbol：白い円の中に J と C を組み合わせたマークと赤い円があり、外側を黒い輪が囲んでいる" width="120" />
+
+| SVG | PNG（500 × 500 px） |
+| --- | --- |
+| [joc-mainnet-symbol.svg](assets/network-symbol/joc-mainnet-symbol.svg) | [joc-mainnet-symbol.png](assets/network-symbol/joc-mainnet-symbol.png) |
+
+## JOC Mainnet Symbol
+
+JOC メインネットを表すシンボルです。ウォレットやアプリでネットワークを表示するときに使います。
+
+<img src="assets/network-symbol/joc-mainnet-symbol.svg" alt="JOC Mainnet Symbol：白い円の中に J と C を組み合わせたマークと赤い円があり、外側を黒い輪が囲んでいる" width="120" />
+
+| SVG | PNG（500 × 500 px） |
+| --- | --- |
+| [joc-mainnet-symbol.svg](assets/network-symbol/joc-mainnet-symbol.svg) | [joc-mainnet-symbol.png](assets/network-symbol/joc-mainnet-symbol.png) |
+
+## JOC Testnet Symbol
+
+JOC テストネットを表すシンボルです。メインネットと区別できるよう、グレーで表されています。
+
+<img src="assets/network-symbol/joc-testnet-symbol.svg" alt="JOC Testnet Symbol：グレーの円の中に J と C を組み合わせた白いマークがあり、外側を濃いグレーの輪が囲んでいる" width="120" />
+
+| SVG | PNG（500 × 500 px） |
+| --- | --- |
+| [joc-testnet-symbol.svg](assets/network-symbol/joc-testnet-symbol.svg) | [joc-testnet-symbol.png](assets/network-symbol/joc-testnet-symbol.png) |
+
+## 禁止されている使用方法
+
+ロゴとシンボルを使うときは、次のことをしてはなりません。
+
+1. 比率を変えるなど、変形してはならない。
+2. 回転してはならない。
+3. トークンシンボルに他の文字を組み合わせてはならない。
+4. 色を変更してはならない。
+5. 影をつけてはならない。
+6. トークンシンボルの背景を透過してはならない。

@@ -4,5 +4,9 @@
   "locales": [
     "ja",
     "en"
+  ],
+  "ignoredDirectories": [
+    "99-archive",
+    "brand-guidelines"
   ]
 }
