@@ -15,7 +15,7 @@ Japan Open Chain（JOC）のロゴとシンボルの素材、および使用上�
 
 **[japan-open-chain-brand-assets.zip をダウンロード](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/japan-open-chain-brand-assets.zip)**
 
-個別のファイルは、以下の各項目からダウンロードできます。印刷物や大きく表示する場合は、拡大しても劣化しない SVG をお使いください。
+個別のファイルは、以下の各項目から入手できます。ファイル名を押すとブラウザで開き、[⬇ DL] を押すとそのファイルを ZIP で保存します。印刷物や大きく表示する場合は、拡大しても劣化しない SVG をお使いください。
 
 ## 素材一覧
 
@@ -35,8 +35,8 @@ Japan Open Chain（JOC）のロゴとシンボルの素材、および使用上�
 
 | バリエーション | SVG | PNG（2000 × 388 px） |
 | --- | --- | --- |
-| Color（明るい背景用） | [joc-text-logo-color.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-color.svg) | [joc-text-logo-color.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-color.png) |
-| White（暗い背景用） | [joc-text-logo-white.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-white.svg) | [joc-text-logo-white.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-white.png) |
+| Color（明るい背景用） | [joc-text-logo-color.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-color.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-color-svg.zip) | [joc-text-logo-color.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-color.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-color-png.zip) |
+| White（暗い背景用） | [joc-text-logo-white.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-white.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-white-svg.zip) | [joc-text-logo-white.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-white.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-white-png.zip) |
 
 > **ご注意**
 >
@@ -50,9 +50,9 @@ Japan Open Chain（JOC）のロゴとシンボルの素材、および使用上�
 
 | バリエーション | SVG | PNG（2000 × 2000 px） |
 | --- | --- | --- |
-| Color（明るい背景用） | [joc-square-logo-color.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-color.svg) | [joc-square-logo-color.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-color.png) |
-| Border（黒い枠付き） | [joc-square-logo-border.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-border.svg) | [joc-square-logo-border.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-border.png) |
-| White（暗い背景用） | [joc-square-logo-white.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-white.svg) | [joc-square-logo-white.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-white.png) |
+| Color（明るい背景用） | [joc-square-logo-color.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-color.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-color-svg.zip) | [joc-square-logo-color.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-color.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-color-png.zip) |
+| Border（黒い枠付き） | [joc-square-logo-border.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-border.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-border-svg.zip) | [joc-square-logo-border.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-border.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-border-png.zip) |
+| White（暗い背景用） | [joc-square-logo-white.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-white.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-white-svg.zip) | [joc-square-logo-white.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-white.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-white-png.zip) |
 
 > **ご注意**
 >
@@ -66,7 +66,7 @@ Japan Open Chain（JOC）のロゴとシンボルの素材、および使用上�
 
 | SVG | PNG（500 × 500 px） |
 | --- | --- |
-| [joc-mainnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.svg) | [joc-mainnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.png) |
+| [joc-mainnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-svg.zip) | [joc-mainnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-png.zip) |
 
 ## JOC Mainnet Symbol
 
@@ -76,7 +76,7 @@ JOC メインネットを表すシンボルです。ウォレットやアプリ�
 
 | SVG | PNG（500 × 500 px） |
 | --- | --- |
-| [joc-mainnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.svg) | [joc-mainnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.png) |
+| [joc-mainnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-svg.zip) | [joc-mainnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-png.zip) |
 
 ## JOC Testnet Symbol
 
@@ -86,7 +86,7 @@ JOC テストネットを表すシンボルです。メインネットと区別�
 
 | SVG | PNG（500 × 500 px） |
 | --- | --- |
-| [joc-testnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-testnet-symbol.svg) | [joc-testnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-testnet-symbol.png) |
+| [joc-testnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-testnet-symbol.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-testnet-symbol-svg.zip) | [joc-testnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-testnet-symbol.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-testnet-symbol-png.zip) |
 
 ## 禁止されている使用方法
 
