@@ -1,7 +1,8 @@
 ---
 title: Japan Open Chain Brand Guidelines
 navigation:
-  order: 100
+  title: Brand Guidelines
+  order: 300
 ---
 
 # Japan Open Chain Brand Guidelines
@@ -30,7 +31,7 @@ You can also download each file from the sections below. For print, or wherever 
 
 The horizontal logo, for websites, email and documents.
 
-<img src="../../assets/text-logo/joc-text-logo-color.svg" alt="Text Logo (Color): JAPAN OPEN CHAIN in black on one line on white, with only the O of OPEN in red" width="480" />
+<img src="../../assets/text-logo/joc-text-logo-color.png" alt="Text Logo (Color): JAPAN OPEN CHAIN in black on one line on white, with only the O of OPEN in red" width="480" />
 
 | Variant | SVG | PNG (2000 × 388 px) |
 | --- | --- | --- |
@@ -45,7 +46,7 @@ The horizontal logo, for websites, email and documents.
 
 The square logo, for websites, email and documents, and as an icon.
 
-<img src="../../assets/square-logo/joc-square-logo-color.svg" alt="Square Logo (Color): JAPAN, OPEN and CHAIN on three lines in a white square, with only the O of OPEN in red" width="200" />
+<img src="../../assets/square-logo/joc-square-logo-color.png" alt="Square Logo (Color): JAPAN, OPEN and CHAIN on three lines in a white square, with only the O of OPEN in red" width="200" />
 
 | Variant | SVG | PNG (2000 × 2000 px) |
 | --- | --- | --- |
@@ -61,7 +62,7 @@ The square logo, for websites, email and documents, and as an icon.
 
 The symbol of the JOC crypto asset, for showing JOC on exchanges, in wallets and on price sites. It has the same design as the [JOC Mainnet Symbol](#joc-mainnet-symbol) and uses the same files.
 
-<img src="../../assets/network-symbol/joc-mainnet-symbol.svg" alt="Token Symbol: a mark combining J and C with a red circle, inside a white disc with a black ring" width="120" />
+<img src="../../assets/network-symbol/joc-mainnet-symbol.png" alt="Token Symbol: a mark combining J and C with a red circle, inside a white disc with a black ring" width="120" />
 
 | SVG | PNG (500 × 500 px) |
 | --- | --- |
@@ -71,7 +72,7 @@ The symbol of the JOC crypto asset, for showing JOC on exchanges, in wallets and
 
 The symbol of the JOC mainnet, for showing the network in wallets and apps.
 
-<img src="../../assets/network-symbol/joc-mainnet-symbol.svg" alt="JOC Mainnet Symbol: a mark combining J and C with a red circle, inside a white disc with a black ring" width="120" />
+<img src="../../assets/network-symbol/joc-mainnet-symbol.png" alt="JOC Mainnet Symbol: a mark combining J and C with a red circle, inside a white disc with a black ring" width="120" />
 
 | SVG | PNG (500 × 500 px) |
 | --- | --- |
@@ -81,7 +82,7 @@ The symbol of the JOC mainnet, for showing the network in wallets and apps.
 
 The symbol of the JOC testnet. It is grey, to tell it apart from the mainnet.
 
-<img src="../../assets/network-symbol/joc-testnet-symbol.svg" alt="JOC Testnet Symbol: a white mark combining J and C inside a grey disc with a dark grey ring" width="120" />
+<img src="../../assets/network-symbol/joc-testnet-symbol.png" alt="JOC Testnet Symbol: a white mark combining J and C inside a grey disc with a dark grey ring" width="120" />
 
 | SVG | PNG (500 × 500 px) |
 | --- | --- |

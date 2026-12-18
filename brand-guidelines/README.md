@@ -1,7 +1,8 @@
 ---
 title: Japan Open Chain ブランドガイドライン
 navigation:
-  order: 100
+  title: ブランドガイドライン
+  order: 300
 ---
 
 # Japan Open Chain ブランドガイドライン
@@ -30,7 +31,7 @@ Japan Open Chain（JOC）のロゴとシンボルの素材、および使用上�
 
 横長のロゴです。ウェブサイト、メール、文書に使います。
 
-<img src="assets/text-logo/joc-text-logo-color.svg" alt="Text Logo（Color）：白地に黒の文字で JAPAN OPEN CHAIN と横一列に書かれ、OPEN の O だけが赤い" width="480" />
+<img src="assets/text-logo/joc-text-logo-color.png" alt="Text Logo（Color）：白地に黒の文字で JAPAN OPEN CHAIN と横一列に書かれ、OPEN の O だけが赤い" width="480" />
 
 | バリエーション | SVG | PNG（2000 × 388 px） |
 | --- | --- | --- |
@@ -45,7 +46,7 @@ Japan Open Chain（JOC）のロゴとシンボルの素材、および使用上�
 
 正方形のロゴです。ウェブサイト、メール、文書のほか、アイコンとしても使えます。
 
-<img src="assets/square-logo/joc-square-logo-color.svg" alt="Square Logo（Color）：白い正方形の中に JAPAN、OPEN、CHAIN が 3 行で書かれ、OPEN の O だけが赤い" width="200" />
+<img src="assets/square-logo/joc-square-logo-color.png" alt="Square Logo（Color）：白い正方形の中に JAPAN、OPEN、CHAIN が 3 行で書かれ、OPEN の O だけが赤い" width="200" />
 
 | バリエーション | SVG | PNG（2000 × 2000 px） |
 | --- | --- | --- |
@@ -61,7 +62,7 @@ Japan Open Chain（JOC）のロゴとシンボルの素材、および使用上�
 
 暗号資産 JOC を表すシンボルです。取引所、ウォレット、価格情報サイトなどで JOC を表示するときに使います。デザインは [JOC Mainnet Symbol](#joc-mainnet-symbol) と同じで、同じファイルを使います。
 
-<img src="assets/network-symbol/joc-mainnet-symbol.svg" alt="Token Symbol：白い円の中に J と C を組み合わせたマークと赤い円があり、外側を黒い輪が囲んでいる" width="120" />
+<img src="assets/network-symbol/joc-mainnet-symbol.png" alt="Token Symbol：白い円の中に J と C を組み合わせたマークと赤い円があり、外側を黒い輪が囲んでいる" width="120" />
 
 | SVG | PNG（500 × 500 px） |
 | --- | --- |
@@ -71,7 +72,7 @@ Japan Open Chain（JOC）のロゴとシンボルの素材、および使用上�
 
 JOC メインネットを表すシンボルです。ウォレットやアプリでネットワークを表示するときに使います。
 
-<img src="assets/network-symbol/joc-mainnet-symbol.svg" alt="JOC Mainnet Symbol：白い円の中に J と C を組み合わせたマークと赤い円があり、外側を黒い輪が囲んでいる" width="120" />
+<img src="assets/network-symbol/joc-mainnet-symbol.png" alt="JOC Mainnet Symbol：白い円の中に J と C を組み合わせたマークと赤い円があり、外側を黒い輪が囲んでいる" width="120" />
 
 | SVG | PNG（500 × 500 px） |
 | --- | --- |
@@ -81,7 +82,7 @@ JOC メインネットを表すシンボルです。ウォレットやアプリ�
 
 JOC テストネットを表すシンボルです。メインネットと区別できるよう、グレーで表されています。
 
-<img src="assets/network-symbol/joc-testnet-symbol.svg" alt="JOC Testnet Symbol：グレーの円の中に J と C を組み合わせた白いマークがあり、外側を濃いグレーの輪が囲んでいる" width="120" />
+<img src="assets/network-symbol/joc-testnet-symbol.png" alt="JOC Testnet Symbol：グレーの円の中に J と C を組み合わせた白いマークがあり、外側を濃いグレーの輪が囲んでいる" width="120" />
 
 | SVG | PNG（500 × 500 px） |
 | --- | --- |
