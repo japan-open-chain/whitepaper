@@ -15,7 +15,7 @@ One ZIP file with every logo and symbol, in SVG and PNG.
 
 **[Download japan-open-chain-brand-assets.zip](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/japan-open-chain-brand-assets.zip)**
 
-You can also get each file from the sections below. A file name opens the file in your browser; ⬇ DL saves it as a ZIP. For print, or wherever the logo is shown large, use SVG: it does not lose quality when enlarged.
+You can also get each file from the sections below. A file name opens the file in your browser; the ⤓ beside it saves it as a ZIP. For print, or wherever the logo is shown large, use SVG: it does not lose quality when enlarged.
 
 ## Assets
 
@@ -35,8 +35,8 @@ The horizontal logo, for websites, email and documents.
 
 | Variant | SVG | PNG (2000 × 388 px) |
 | --- | --- | --- |
-| Color (for light backgrounds) | [joc-text-logo-color.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-color.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-color-svg.zip) | [joc-text-logo-color.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-color.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-color-png.zip) |
-| White (for dark backgrounds) | [joc-text-logo-white.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-white.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-white-svg.zip) | [joc-text-logo-white.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-white.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-white-png.zip) |
+| Color (for light backgrounds) | [joc-text-logo-color.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-color.svg) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-color-svg.zip "Download") | [joc-text-logo-color.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-color.png) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-color-png.zip "Download") |
+| White (for dark backgrounds) | [joc-text-logo-white.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-white.svg) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-white-svg.zip "Download") | [joc-text-logo-white.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/text-logo/joc-text-logo-white.png) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-text-logo-white-png.zip "Download") |
 
 > **Note**
 >
@@ -50,9 +50,9 @@ The square logo, for websites, email and documents, and as an icon.
 
 | Variant | SVG | PNG (2000 × 2000 px) |
 | --- | --- | --- |
-| Color (for light backgrounds) | [joc-square-logo-color.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-color.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-color-svg.zip) | [joc-square-logo-color.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-color.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-color-png.zip) |
-| Border (with a black frame) | [joc-square-logo-border.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-border.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-border-svg.zip) | [joc-square-logo-border.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-border.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-border-png.zip) |
-| White (for dark backgrounds) | [joc-square-logo-white.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-white.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-white-svg.zip) | [joc-square-logo-white.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-white.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-white-png.zip) |
+| Color (for light backgrounds) | [joc-square-logo-color.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-color.svg) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-color-svg.zip "Download") | [joc-square-logo-color.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-color.png) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-color-png.zip "Download") |
+| Border (with a black frame) | [joc-square-logo-border.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-border.svg) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-border-svg.zip "Download") | [joc-square-logo-border.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-border.png) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-border-png.zip "Download") |
+| White (for dark backgrounds) | [joc-square-logo-white.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-white.svg) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-white-svg.zip "Download") | [joc-square-logo-white.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/square-logo/joc-square-logo-white.png) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-square-logo-white-png.zip "Download") |
 
 > **Note**
 >
@@ -66,7 +66,7 @@ The symbol of the JOC crypto asset, for showing JOC on exchanges, in wallets and
 
 | SVG | PNG (500 × 500 px) |
 | --- | --- |
-| [joc-mainnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-svg.zip) | [joc-mainnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-png.zip) |
+| [joc-mainnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.svg) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-svg.zip "Download") | [joc-mainnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.png) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-png.zip "Download") |
 
 ## JOC Mainnet Symbol
 
@@ -76,7 +76,7 @@ The symbol of the JOC mainnet, for showing the network in wallets and apps.
 
 | SVG | PNG (500 × 500 px) |
 | --- | --- |
-| [joc-mainnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-svg.zip) | [joc-mainnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-png.zip) |
+| [joc-mainnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.svg) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-svg.zip "Download") | [joc-mainnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-mainnet-symbol.png) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-mainnet-symbol-png.zip "Download") |
 
 ## JOC Testnet Symbol
 
@@ -86,7 +86,7 @@ The symbol of the JOC testnet. It is grey, to tell it apart from the mainnet.
 
 | SVG | PNG (500 × 500 px) |
 | --- | --- |
-| [joc-testnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-testnet-symbol.svg) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-testnet-symbol-svg.zip) | [joc-testnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-testnet-symbol.png) [⬇ DL](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-testnet-symbol-png.zip) |
+| [joc-testnet-symbol.svg](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-testnet-symbol.svg) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-testnet-symbol-svg.zip "Download") | [joc-testnet-symbol.png](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/assets/network-symbol/joc-testnet-symbol.png) [⤓](https://raw.githubusercontent.com/japan-open-chain/whitepaper/master/brand-guidelines/downloads/joc-testnet-symbol-png.zip "Download") |
 
 ## Prohibited Uses
 
